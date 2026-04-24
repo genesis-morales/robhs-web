@@ -1,21 +1,17 @@
 {
-  "extends": "astro/tsconfigs/strict",
-  "include": [
-    ".astro/types.d.ts",
-    "**/*"
-  ],
-  "exclude": [
-    "dist"
-  ],
   "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "jsx": "react-jsx",
     "jsxImportSource": "react",
-
-    "baseUrl": ".",
+    "strict": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "paths": {
-      "@/*": ["src/*"]
-    },
-
-    "ignoreDeprecations": "6.0"
-  }
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*", "*.config.*"]
 }

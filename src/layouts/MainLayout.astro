@@ -1,19 +1,30 @@
 ---
+// src/layouts/MainLayout.astro
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import WhatsAppFloat from "@/components/floats/WhatsAppFloat";
+import "@/styles/global.css";
 ---
+
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title><slot name="title" /></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Clases de guitarra, bajo, producción musical y piano con Robhs — artista nacional." />
+    <meta property="og:title" content="Clases de música con Robhs" />
+    <meta property="og:description" content="Guitarra, bajo y producción musical (avanzado) · Piano para principiantes. Agendá directo desde la página." />
+    <title>Robhs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
 
-  <body class="bg-slate-950 text-white">
-    <Navbar />
+  <body class="bg-[#110d17] text-white antialiased">
+    <Navbar client:load />
     <main>
       <slot />
     </main>
     <Footer />
+    <WhatsAppFloat client:load />
   </body>
 </html>

@@ -1,11 +1,24 @@
 ---
+// src/pages/index.astro
 import MainLayout from "@/layouts/MainLayout.astro";
 import HeroSection from "@/components/sections/HeroSection";
+import Services from "@/components/sections/Services";
+import Contact from "@/components/sections/Contact";
 ---
+
 <MainLayout>
+  <Fragment slot="title">Clases de música</Fragment>
+
   <HeroSection
-    title="Creamos páginas web rápidas que consiguen clientes"
-    subtitle="Diseño moderno, carga ultra rápida y optimización SEO para negocios locales."
-    ctaText="Solicitar información"
+    client:load
+    title="Clases de música con quien realmente las vive."
+    subtitle="Robhs enseña guitarra, bajo y producción musical para músicos con base, y piano para quienes empiezan desde cero. Sin relleno, sin teoría vacía."
+    ctaText="Agendar clase"
+    ctaSecondaryText="Ver clases"
+    ctaLink="#agenda"
   />
+
+  <Services />
+
+  <Contact client:load />
 </MainLayout>
