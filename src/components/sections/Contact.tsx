@@ -46,14 +46,13 @@ export default function Contact() {
                 Perfil artístico
               </span>
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Conoce a Robhs.<br /> Un artista con presencia activa.
+                Conoce a Robhs.<br />
               </h2>
             </div>
             <p className="text-white/55 text-sm leading-relaxed">
-              Robhs es artista nacional con presencia activa en plataformas de
-              streaming. Esa experiencia real es parte de lo que trae a cada
-              clase: no solo técnica, sino criterio, proceso y perspectiva de
-              alguien que trabaja en música todos los días.
+              Soy artista nacional con presencia activa en plataformas de streaming.
+              Esa experiencia real es parte de lo que traigo a cada clase: no solo técnica, sino
+              criterio, proceso y perspectiva de alguien que vive de la música todos los días.
             </p>
             <div className="flex flex-wrap gap-3 pt-1">
               {platforms.map((p) => (
