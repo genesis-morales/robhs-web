@@ -7,6 +7,12 @@ type Service = {
 };
 
 const services: Service[] = [
+    {
+    name: "Piano",
+    level: "Principiantes",
+    description:
+      "Ruta clara para empezar desde cero. Bases sólidas, sin saltarse pasos, sin perderse en el camino.",
+  },
   {
     name: "Guitarra",
     level: "Avanzado",
@@ -19,17 +25,17 @@ const services: Service[] = [
     description:
       "Groove, precisión y musicalidad. Enfocado en entender el rol del instrumento dentro de un proyecto.",
   },
+    {
+    name: "Ukelele",
+    level: "Principiantes",
+    description:
+      "Ideal para empezar en el mundo de los instrumentos de cuerda. Acordes, ritmo y canciones reales desde la primera clase.",
+  },
   {
     name: "Producción musical",
     level: "Avanzado",
     description:
       "Para artistas que quieren producir mejor, profesionalizar su proceso y entender su propio sonido.",
-  },
-  {
-    name: "Piano",
-    level: "Principiantes",
-    description:
-      "Ruta clara para empezar desde cero. Bases sólidas, sin saltarse pasos, sin perderse en el camino.",
   },
 ];
 
@@ -89,7 +95,6 @@ export default function Services() {
             </article>
           ))}
         </div>
-
       </div>
     </section>
   );

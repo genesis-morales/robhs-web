@@ -85,7 +85,7 @@ export default function HeroSection({
           />
           <div className="bg-white/3 px-4 py-3 border-t border-white/7">
             <span className="text-xs text-white/50">
-              Artista nacional · Guitarra · Bajo · Producción · Piano
+              Artista nacional · Guitarra · Bajo · Ukelele · Producción · Piano
             </span>
           </div>
         </div>

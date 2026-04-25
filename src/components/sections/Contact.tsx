@@ -16,15 +16,15 @@ const platforms = [
 const faqs = [
   {
     q: "¿Las clases son presenciales o virtuales?",
-    a: "Robhs ofrece ambas modalidades. Podés elegir la que mejor se adapte a tu disponibilidad al momento de agendar.",
+    a: "Se ofrecen ambas modalidades. Podés elegir la que mejor se adapte a tu disponibilidad al momento de agendar.",
   },
   {
     q: "¿Necesito tener instrumento propio?",
-    a: "Sí. Para guitarra, bajo y piano se recomienda tener acceso al instrumento para practicar entre clases.",
+    a: "Sí. Para guitarra, bajo, ukelele y piano se recomienda tener acceso al instrumento para practicar entre clases.",
   },
   {
     q: "¿Desde qué edad se puede tomar clases?",
-    a: "No hay restricción de edad. Lo importante es el nivel: guitarra, bajo y producción requieren base previa; piano está pensado para quienes empiezan desde cero.",
+    a: "No hay restricción de edad. Lo importante es el nivel: guitarra, bajo, ukelele y producción requieren base previa; piano está pensado para quienes empiezan desde cero.",
   },
   {
     q: "¿Cuánto dura cada clase?",
@@ -46,7 +46,7 @@ export default function Contact() {
                 Perfil artístico
               </span>
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Conoce a Robhs.<br />
+                Conoce un poco de mi música.<br />
               </h2>
             </div>
             <p className="text-white/55 text-sm leading-relaxed">
