@@ -27,7 +27,7 @@ const services: Service[] = [
   },
     {
     name: "Ukelele",
-    level: "Principiantes",
+    level: "Avanzado",
     description:
       "Ideal para empezar en el mundo de los instrumentos de cuerda. Acordes, ritmo y canciones reales desde la primera clase.",
   },
