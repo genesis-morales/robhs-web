@@ -6,6 +6,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+
     --font-heading: var(--font-sans);
     --font-sans: 'Geist Variable', sans-serif;
     --color-sidebar-ring: var(--sidebar-ring);
@@ -123,5 +124,6 @@
   }
   html {
     @apply font-sans;
+    scroll-padding-top: 100px;
   }
 }
