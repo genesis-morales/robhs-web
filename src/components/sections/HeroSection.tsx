@@ -56,8 +56,9 @@ export default function HeroSection({
           {/* Stats */}
           <div className="grid grid-cols-3 gap-3 pt-2">
             {[
-              { label: "Guitarra", sub: "Avanzado" },
               { label: "Piano", sub: "Principiantes" },
+              { label: "Guitarra", sub: "Avanzado" },
+              { label: "Ukelele", sub: "Avanzado" },
               { label: "Producción", sub: "Avanzado" },
             ].map((s) => (
               <div
