@@ -14,7 +14,7 @@ export default function Navbar() {
           <span className="w-9 h-9 rounded-xl bg-purple-500/20 border border-white/10 grid place-items-center">
             <IconMusic />
           </span>
-          ROBHS
+          ROBERTO HERRERA
         </a>
 
         {/* Links desktop */}

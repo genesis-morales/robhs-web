@@ -46,7 +46,7 @@ export default function Contact() {
                 Perfil artístico
               </span>
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-                Robhs hace música.<br />También enseña a hacerla.
+                Conoce a Robhs.<br /> Un artista con presencia activa.
               </h2>
             </div>
             <p className="text-white/55 text-sm leading-relaxed">
