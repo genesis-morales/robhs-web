@@ -76,7 +76,7 @@ export default function HeroSection({
         {/* Columna derecha — imagen */}
         <div className="hidden md:block rounded-2xl overflow-hidden border border-white/8 shadow-2xl shadow-purple-900/20">
           <img
-            src="src/assets/images/robhs.jpg"
+            src="public/images/robhs.jpg"
             alt="Guitarrista tocando en un escenario con luces moradas"
             width="866"
             height="487"
