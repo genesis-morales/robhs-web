@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "¿Desde qué edad se puede tomar clases?",
-    a: "No hay restricción de edad. Lo importante es el nivel: guitarra, bajo, ukelele y producción requieren base previa; piano está pensado para quienes empiezan desde cero.",
+    a: "No hay restricción de edad. Guitarra, bajo, ukelele y producción están abiertos a principiantes y avanzados; piano está pensado únicamente para quienes empiezan desde cero.",
   },
   {
     q: "¿Cuánto dura cada clase?",

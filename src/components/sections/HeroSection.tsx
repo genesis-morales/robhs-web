@@ -57,9 +57,9 @@ export default function HeroSection({
           <div className="grid grid-cols-3 gap-3 pt-2">
             {[
               { label: "Piano", sub: "Principiantes" },
-              { label: "Guitarra", sub: "Avanzado" },
-              { label: "Ukelele", sub: "Avanzado" },
-              { label: "Producción", sub: "Avanzado" },
+              { label: "Guitarra", sub: "Cualquier nivel" },
+              { label: "Ukelele", sub: "Cualquier nivel" },
+              { label: "Producción", sub: "Cualquier nivel" },
             ].map((s) => (
               <div
                 key={s.label}

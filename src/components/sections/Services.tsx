@@ -3,7 +3,7 @@
 type Service = {
   name: string;
   description: string;
-  level: "Avanzado" | "Principiantes";
+  level: "Cualquier nivel" | "Principiantes";
 };
 
 const services: Service[] = [
@@ -15,33 +15,33 @@ const services: Service[] = [
   },
   {
     name: "Guitarra",
-    level: "Avanzado",
+    level: "Cualquier nivel",
     description:
       "Para quienes ya tocan y quieren trabajar técnica, ejecución e interpretación con criterio real.",
   },
   {
     name: "Bajo",
-    level: "Avanzado",
+    level: "Cualquier nivel",
     description:
       "Groove, precisión y musicalidad. Enfocado en entender el rol del instrumento dentro de un proyecto.",
   },
     {
     name: "Ukelele",
-    level: "Avanzado",
+    level: "Cualquier nivel",
     description:
       "Ideal para empezar en el mundo de los instrumentos de cuerda. Acordes, ritmo y canciones reales desde la primera clase.",
   },
   {
     name: "Producción musical",
-    level: "Avanzado",
+    level: "Cualquier nivel",
     description:
       "Para artistas que quieren producir mejor, profesionalizar su proceso y entender su propio sonido.",
   },
 ];
 
 const levelStyles: Record<Service["level"], string> = {
-  Avanzado: "bg-purple-500/15 text-purple-300 border border-purple-500/20",
-  Principiantes: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/20",
+  "Cualquier nivel": "bg-blue-500/15 text-blue-300 border border-blue-500/20",
+  "Principiantes": "bg-emerald-500/15 text-emerald-300 border border-emerald-500/20",
 };
 
 export default function Services() {
