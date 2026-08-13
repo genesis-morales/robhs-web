@@ -4,7 +4,7 @@ import { IconWhatsApp } from "@/components/icons/Icons";
 export default function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/50683122769?text=Hola%2C%20estoy%20interesado%20en%20agendar%20una%20clase"
+      href="https://wa.me/50663309423?text=Hola%2C%20estoy%20interesado%20en%20agendar%20una%20clase"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escribir por WhatsApp"

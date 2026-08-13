@@ -95,7 +95,7 @@ export default function Contact() {
                 <IconArrowRight />
               </a>
               <a
-                href="https://wa.me/50683122769?text=Hola%2C%20estoy%20interesado%20en%20agendar%20una%20clase"
+                href="https://wa.me/50663309423?text=Hola%2C%20estoy%20interesado%20en%20agendar%20una%20clase"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 w-full bg-white/5 hover:bg-white/10 text-white font-medium px-6 py-3.5 rounded-full border border-white/10 transition-colors"
