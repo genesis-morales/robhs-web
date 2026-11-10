@@ -3,22 +3,18 @@
 import MainLayout from "@/layouts/MainLayout.astro";
 import HeroSection from "@/components/sections/HeroSection";
 import Services from "@/components/sections/Services";
-import Contact from "@/components/sections/Contact";
+import RobSection from "@/components/sections/RobSection";
+import NinosSection from "@/components/sections/NinosSection";
+import AgendaSection from "@/components/sections/AgendaSection";
+import FAQSection from "@/components/sections/FAQSection";
 ---
 
-<MainLayout>
-  <Fragment slot="title">Clases de música</Fragment>
+<MainLayout title="Profe Rob · Clases de música">
 
-  <HeroSection
-    client:load
-    title="Clases de música con quien realmente las vive."
-    subtitle="Para los que quieren avanzar de verdad, no solo practicar escalas. Sin relleno, sin teoría vacía."
-    ctaText="Agendar clase"
-    ctaSecondaryText="Ver clases"
-    ctaLink="#agenda"
-  />
-
+  <HeroSection client:load />
   <Services />
-
-  <Contact client:load />
+  <RobSection />
+  <NinosSection />
+  <AgendaSection />
+  <FAQSection client:load />
 </MainLayout>

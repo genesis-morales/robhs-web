@@ -1,100 +1,128 @@
 // src/components/sections/Services.tsx
+import { Pentagrama, StickerNuevo } from "@/components/icons/Assets";
 
 type Service = {
   name: string;
+  level: string;
+  levelTag?: "Principiantes" | "Cualquier nivel" | "Niños";
   description: string;
-  level: "Cualquier nivel" | "Principiantes";
+  isNew?: boolean;
 };
 
 const services: Service[] = [
-    {
+  {
     name: "Piano",
     level: "Principiantes",
-    description:
-      "Ruta clara para empezar desde cero. Bases sólidas, sin saltarse pasos, sin perderse en el camino.",
+    levelTag: "Principiantes",
+    description: "Para empezar desde cero: postura, lectura básica y tus primeras canciones.",
   },
   {
     name: "Guitarra",
     level: "Cualquier nivel",
-    description:
-      "Para quienes ya tocan y quieren trabajar técnica, ejecución e interpretación con criterio real.",
+    levelTag: "Cualquier nivel",
+    description: "Desde los primeros acordes hasta técnica e interpretación. Con las canciones que vos querés tocar.",
   },
   {
     name: "Bajo",
     level: "Cualquier nivel",
-    description:
-      "Groove, precisión y musicalidad. Enfocado en entender el rol del instrumento dentro de un proyecto.",
+    levelTag: "Cualquier nivel",
+    description: "Groove, precisión y oído. Entender qué hace el bajo dentro de una banda.",
   },
-    {
+  {
     name: "Ukelele",
     level: "Cualquier nivel",
-    description:
-      "Ideal para empezar en el mundo de los instrumentos de cuerda. Acordes, ritmo y canciones reales desde la primera clase.",
+    levelTag: "Cualquier nivel",
+    description: "El instrumento más amable para empezar. Acordes, ritmo y canciones desde la primera clase.",
   },
   {
     name: "Producción musical",
     level: "Cualquier nivel",
-    description:
-      "Para artistas que quieren producir mejor, profesionalizar su proceso y entender su propio sonido.",
+    levelTag: "Cualquier nivel",
+    description: "Grabar, mezclar y terminar tus canciones. Para quien ya hace música y quiere que suene mejor.",
+  },
+  {
+    name: "Estímulo musical",
+    level: "Niños",
+    levelTag: "Niños",
+    description: "Juego, ritmo y canto para que los más pequeños descubran la música antes de escoger un instrumento.",
+    isNew: true,
   },
 ];
 
-const levelStyles: Record<Service["level"], string> = {
-  "Cualquier nivel": "bg-blue-500/15 text-blue-300 border border-blue-500/20",
-  "Principiantes": "bg-emerald-500/15 text-emerald-300 border border-emerald-500/20",
+const levelColor: Record<string, string> = {
+  Principiantes: "text-[#C20768]",
+  "Cualquier nivel": "text-[#8E0A52]",
+  Niños: "text-[#8E0A52]",
 };
 
 export default function Services() {
   return (
-    <section id="clases" className="py-24 px-6">
-      <div className="max-w-6xl mx-auto space-y-12">
+    <section id="clases" className="py-24 px-6 bg-[#F3ECE4]">
+      <div className="max-w-6xl mx-auto">
 
-        {/* Encabezado */}
-        <div className="space-y-3 max-w-xl">
-          <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-purple-300 bg-purple-500/10 border border-purple-500/20 px-4 py-2 rounded-full">
-            Oferta de clases
-          </span>
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
-            Elegí lo que querés aprender.
+        {/* Header */}
+        <div className="grid md:grid-cols-2 gap-6 mb-10">
+          <h2 className="font-heading text-4xl md:text-5xl font-extrabold text-[#1B1518] leading-tight tracking-tight">
+            Escogé lo que querés aprender.
           </h2>
-          <p className="text-white/55 text-base leading-relaxed">
-            Cada clase tiene un enfoque definido y está pensada para un nivel
-            específico. Sin cursos genéricos, sin promesas vacías.
+          <p className="text-[#1B1518]/75 text-base leading-relaxed self-end">
+            Vos escogés el instrumento y el nivel.<br />Rob arma el plan con vos.
           </p>
         </div>
 
-        {/* Grid de tarjetas */}
-        <div className="grid sm:grid-cols-2 gap-4">
-          {services.map((service) => (
-            <article
+        {/* Pentagrama top */}
+        <div className="mb-10 h-[18px]">
+          <Pentagrama />
+        </div>
+
+        {/* List */}
+        <div>
+          {services.map((service, i) => (
+            <div
               key={service.name}
-              className="bg-white/3 border border-white/7 rounded-2xl p-6 space-y-4 hover:bg-white/5 transition-colors"
+              className={`grid md:grid-cols-[220px_1fr_auto] gap-4 md:gap-8 items-start py-7 ${
+                i < services.length - 1 ? "border-b border-[#1B1518]/18" : ""
+              }`}
             >
-              <div className="flex items-start justify-between gap-3">
-                <h3 className="text-lg font-bold text-white">
+              {/* Name + level + sticker */}
+              <div>
+                <h3 className="font-heading text-3xl font-bold text-[#1B1518] leading-tight">
                   {service.name}
                 </h3>
-                <span
-                  className={`text-xs font-semibold px-3 py-1 rounded-full shrink-0 ${levelStyles[service.level]}`}
-                >
-                  {service.level}
-                </span>
+                <div className="flex items-center gap-2 mt-0.5 flex-wrap">
+                  <span className={`text-sm font-medium ${levelColor[service.level]}`}>
+                    {service.level}
+                  </span>
+                  {service.isNew && (
+                    <StickerNuevo className="h-[32px] w-auto inline-block" />
+                  )}
+                </div>
               </div>
-              <p className="text-sm text-white/55 leading-relaxed">
+
+              {/* Description */}
+              <p className="text-[#1B1518]/75 text-base leading-relaxed pt-1">
                 {service.description}
               </p>
+
+              {/* CTA */}
               <a
                 href="#agenda"
-                className="inline-flex items-center gap-1.5 text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#C20768] hover:text-[#8E0A52] transition-colors pt-1 whitespace-nowrap"
               >
-                Agendar clase
+                Agendar
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                  <path d="M5 12h14M12 5l7 7-7 7" />
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
                 </svg>
               </a>
-            </article>
+            </div>
           ))}
         </div>
+
+        {/* Pentagrama bottom */}
+        <div className="mt-10 h-[18px]">
+          <Pentagrama />
+        </div>
+
       </div>
     </section>
   );

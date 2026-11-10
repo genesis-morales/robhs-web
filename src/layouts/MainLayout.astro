@@ -4,22 +4,28 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppFloat from "@/components/floats/WhatsAppFloat";
 import "@/styles/global.css";
+
+interface Props {
+  title?: string;
+}
+
+const { title = "Profe Rob · Clases de música" } = Astro.props;
 ---
 
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Clases de guitarra, bajo, producción musical y piano con Roberto Herrera." />
-    <meta property="og:title" content="Clases de música con Roberto Herrera" />
-    <meta property="og:description" content="Guitarra, bajo y producción musical (avanzado) · Piano para principiantes. Agendá directo desde la página." />
-    <title>Roberto Herrera | Clases de música</title>
+    <meta name="description" content="Clases de guitarra, bajo, producción musical y piano con Rob Herrera en San José, Costa Rica." />
+    <meta property="og:title" content="Profe Rob · Clases de música" />
+    <meta property="og:description" content="Guitarra, bajo, ukelele, producción y piano. Presencial o virtual desde San José, Costa Rica." />
+    <title>{title}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@700;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
 
-  <body class="bg-[#110d17] text-white antialiased">
+  <body class="bg-[#F3ECE4] text-[#1B1518] antialiased">
     <Navbar client:load />
     <main>
       <slot />

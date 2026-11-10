@@ -8,7 +8,7 @@ export default function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escribir por WhatsApp"
-      className="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white grid place-items-center shadow-lg shadow-emerald-500/30 transition-colors"
+      className="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#C20768] hover:bg-[#a8065a] text-white grid place-items-center shadow-lg shadow-[#C20768]/30 transition-colors"
     >
       <IconWhatsApp />
     </a>
