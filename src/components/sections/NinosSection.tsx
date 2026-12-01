@@ -9,28 +9,26 @@ const bullets = [
 
 export default function NinosSection() {
   return (
-    <section id="ninos" className="py-24 px-6 bg-[#F3ECE4]">
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <section id="ninos" className="bg-[#F3ECE4] px-5 pt-6 pb-[72px] md:px-8 md:pt-9 md:pb-32">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1fr)] md:gap-10 lg:gap-[88px]">
 
-        {/* Left — rings + photo placeholder */}
-        <div className="relative flex items-center justify-center">
-          {/* Rings */}
-          <div className="relative w-[340px] h-[340px] md:w-[400px] md:h-[400px] shrink-0">
-            <RingsComposition className="w-full h-full" />
-            {/* Photo placeholder centered inside rings */}
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-[44%] h-[44%] rounded-3xl bg-[#CFC2B5] flex items-end justify-center pb-3">
-                <span className="text-[9px] text-[#1B1518]/40 font-medium text-center leading-tight px-2">
-                  Foto: Rob<br/>con un alumno
-                </span>
-              </div>
-            </div>
+        <div className="relative aspect-square w-full max-w-[524px] justify-self-center">
+          <RingsComposition className="absolute inset-0 z-10 h-full w-full" />
+          <div className="absolute inset-[25.5%] overflow-hidden rounded-[30%] bg-[#CFC2B5]">
+            <img
+              src="/images/estimulo-musical.webp"
+              alt="Rob interpretando una canción con su guitarra eléctrica"
+              width="640"
+              height="853"
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full origin-[50%_75%] scale-125 object-cover object-bottom"
+            />
           </div>
         </div>
 
-        {/* Right — text */}
-        <div className="space-y-7">
-          <h2 className="font-heading text-4xl md:text-5xl font-extrabold text-[#1B1518] leading-tight tracking-tight">
+        <div className="space-y-5 md:space-y-6">
+          <h2 className="font-heading text-4xl font-extrabold leading-none tracking-tight text-[#1B1518] md:text-5xl">
             Estímulo musical para niños.
           </h2>
 
@@ -39,7 +37,7 @@ export default function NinosSection() {
             cortas y en movimiento: la música como juego.
           </p>
 
-          <ul className="space-y-4">
+          <ul className="space-y-3">
             {bullets.map((bullet) => (
               <li key={bullet} className="flex items-start gap-3">
                 <PentagramaSmall className="mt-1 shrink-0" />
@@ -50,12 +48,9 @@ export default function NinosSection() {
 
           <a
             href="#agenda"
-            className="inline-flex items-center gap-2 bg-[#C20768] hover:bg-[#a8065a] text-white font-semibold px-6 py-3 rounded-full transition-colors text-sm mt-2"
+            className="inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-[#8E0A52] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#7A0947] md:w-auto"
           >
-            Agendar clase para mi hijo/a
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
+            Agendar una sesión
           </a>
         </div>
 

@@ -129,7 +129,10 @@
   }
   html {
     @apply font-sans;
-    scroll-padding-top: 80px;
+    scroll-padding-top: 65px;
+    @variant md {
+      scroll-padding-top: 93px;
+    }
   }
   h1, h2, h3, h4 {
     font-family: var(--font-heading);

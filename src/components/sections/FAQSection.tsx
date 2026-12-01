@@ -29,9 +29,9 @@ export default function FAQSection() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="preguntas" className="py-24 px-6 bg-[#F3ECE4]">
-      <div className="max-w-4xl mx-auto space-y-10">
-        <h2 className="font-heading text-4xl md:text-5xl font-extrabold text-[#1B1518] leading-tight tracking-tight">
+    <section id="preguntas" className="bg-[#F3ECE4] px-5 py-[68px] md:px-8 md:py-28">
+      <div className="mx-auto max-w-[1200px] space-y-7 md:space-y-10">
+        <h2 className="max-w-[9ch] font-heading text-4xl font-extrabold leading-none tracking-tight text-[#1B1518] md:max-w-none md:text-5xl">
           Preguntas frecuentes.
         </h2>
 
@@ -43,7 +43,7 @@ export default function FAQSection() {
                 onClick={() => setOpen(open === i ? null : i)}
                 aria-expanded={open === i}
               >
-                <span className="font-heading text-lg font-bold text-[#1B1518] leading-snug group-hover:text-[#8E0A52] transition-colors">
+                <span className="font-medium leading-snug text-[#1B1518] transition-colors group-hover:text-[#8E0A52]">
                   {faq.q}
                 </span>
                 <span className="shrink-0 mt-0.5 text-[#8E0A52]" aria-hidden="true">

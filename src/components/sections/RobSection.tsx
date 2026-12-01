@@ -1,14 +1,29 @@
 // src/components/sections/RobSection.tsx
-import { SobreClaro } from "@/components/icons/Assets";
+import { LogoHeader, SobreClaro } from "@/components/icons/Assets";
 
 export default function RobSection() {
   return (
-    <section id="rob" className="py-24 px-6 bg-[#F3ECE4]">
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+    <section id="rob" className="bg-[#F3ECE4] px-5 pt-10 pb-16 md:px-8 md:pt-9 md:pb-24">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-6 md:grid-cols-2 md:gap-12">
 
-        {/* Left — text */}
-        <div className="space-y-6">
-          <h2 className="font-heading text-4xl md:text-5xl font-extrabold text-[#1B1518] leading-tight tracking-tight">
+        <div className="relative aspect-[4/5] w-full max-w-[480px] justify-self-center overflow-hidden rounded-[24px] bg-[#B9AA9C] md:col-start-2 md:row-start-1 md:rounded-[28px]">
+          <img
+            src="/images/hola-soy-rob.webp"
+            alt="Rob tocando la guitarra eléctrica"
+            width="1000"
+            height="1333"
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover object-[50%_65%]"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-linear-to-t from-[#1B1518]/85 to-transparent" aria-hidden="true" />
+          <div className="absolute bottom-6 left-6 md:bottom-7 md:left-7" aria-hidden="true">
+            <LogoHeader className="h-10 w-auto md:h-12" />
+          </div>
+        </div>
+
+        <div className="space-y-5 md:col-start-1 md:row-start-1">
+          <h2 className="font-heading text-4xl font-extrabold leading-none tracking-tight text-[#1B1518] md:text-5xl">
             Hola, soy Rob.
           </h2>
 
@@ -36,23 +51,9 @@ export default function RobSection() {
             ))}
           </div>
 
-          {/* Logo stamp card */}
-          <div className="flex items-center gap-4 pt-4">
-            <SobreClaro className="w-[90px] h-[90px] rounded-xl" />
+          <div className="flex items-center gap-6 pt-1">
+            <SobreClaro className="h-auto w-28 rotate-9 md:w-[136px]" />
             <span className="text-sm text-[#1B1518]/60 font-medium">Rob · Profe de música</span>
-          </div>
-        </div>
-
-        {/* Right — photo placeholder */}
-        <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-b from-[#C8B9A8] to-[#B9AA9C]">
-          <span className="absolute top-4 left-4 text-xs text-[#1B1518]/50 font-medium">
-            Foto: Rob con la guitarra, en clase
-          </span>
-          {/* Logo watermark at bottom */}
-          <div className="absolute bottom-6 left-6">
-            <span className="text-xs text-[#1B1518]/40 font-heading font-bold tracking-widest uppercase">
-              PRO<br/>FE<br/>ROB
-            </span>
           </div>
         </div>
 
